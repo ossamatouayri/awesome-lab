@@ -634,6 +634,7 @@ Resources for academic research and scholarly work.
 
 **Literature Search**
 - **[Google Scholar](https://scholar.google.com/)** - Academic search engine
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - Open 15-language evidence-based health reference directory (CC BY 4.0) with 16 free clinical calculators (41 total web tools), 5 Agent Skills, and zero-auth Remote MCP
 - **[PubMed](https://pubmed.ncbi.nlm.nih.gov/)** - Medical research database
 - **[JSTOR](https://www.jstor.org/)** - Digital library
 - **[arXiv](https://arxiv.org/)** - Preprint repository
