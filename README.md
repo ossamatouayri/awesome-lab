@@ -639,6 +639,7 @@ Resources for academic research and scholarly work.
 - **[arXiv](https://arxiv.org/)** - Preprint repository
 
 **Writing & Collaboration**
+- **[mituan Manuscript Tracker](https://github.com/mituan-ai/manuscript-tracker)** - Track journal submissions and get status updates in Chrome or Edge
 - **[Overleaf](https://www.overleaf.com/)** - LaTeX editor
 - **[Notion](https://www.notion.so/)** - Note-taking and organization
 - **[Obsidian](https://obsidian.md/)** - Knowledge base
